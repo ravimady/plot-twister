@@ -1,0 +1,6 @@
+approach,accuracy,calls,yeses,profit
+"A: most accurate, in testing (sees call length)",0.917,950,627,53200
+"A: most accurate, before any call (length = 0)",0.887,0,0,0
+"B: business questions, before any call",0.82,2263,784,55770
+Simple rule: call only past yeses,0.896,341,214,17990
+Call everyone,0.113,10294,1160,13060
